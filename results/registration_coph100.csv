@@ -1,0 +1,6 @@
+dataset,method,category,pairs,registered,median_error_px,mean_error_px,pct_of_all_pairs_within_5px,pct_of_all_pairs_within_10px,image_width
+COph100,wld,all,27,22,3.48,3.85,66.7,81.5,640
+COph100,sift,all,27,22,3.24,4.14,63.0,77.8,640
+COph100,asift,all,27,26,3.34,4.04,77.8,92.6,640
+COph100,(affine fitted to the ground truth),all,27,27,2.64,2.93,92.6,100.0,640
+COph100,(no registration),all,27,27,62.35,80.27,0.0,0.0,640

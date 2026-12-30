@@ -1,0 +1,4 @@
+method,wrong_pairs_tried,wrongly_accepted,most_inliers
+wld,4,0,5
+sift,4,0,5
+asift,4,0,9

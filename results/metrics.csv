@@ -1,0 +1,16 @@
+dataset,method,transform,n_images,eyes_attempted,all_images_placed,correct,accuracy_pct,mean_seconds
+MFIDDR sample,wld,affine,2,4,4,4,100.0,0.89
+MFIDDR sample,wld,affine,3,4,4,3,75.0,2.37
+MFIDDR sample,wld,affine,4,4,4,1,25.0,5.75
+MFIDDR sample,sift,affine,2,4,4,4,100.0,1.58
+MFIDDR sample,sift,affine,3,4,4,3,75.0,3.7
+MFIDDR sample,sift,affine,4,4,4,3,75.0,6.77
+MFIDDR sample,asift,affine,2,4,4,4,100.0,16.04
+MFIDDR sample,asift,affine,3,4,4,4,100.0,66.27
+MFIDDR sample,asift,affine,4,4,4,0,0.0,105.39
+MFIDDR sample,wld,homography,2,4,4,4,100.0,1.37
+MFIDDR sample,wld,homography,3,4,4,4,100.0,4.37
+MFIDDR sample,wld,homography,4,4,4,3,75.0,7.88
+MFIDDR sample,surf,affine,2,0,,,not run: OpenCV build has no SURF,
+MFIDDR sample,surf,affine,3,0,,,not run: OpenCV build has no SURF,
+MFIDDR sample,surf,affine,4,0,,,not run: OpenCV build has no SURF,

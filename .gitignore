@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+fundus_data/
+logs/
+*.zip
+*.pptx
+manifest.csv
+REPORT.md
