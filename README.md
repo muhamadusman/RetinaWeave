@@ -22,6 +22,10 @@ A fundus camera sees only part of the retina at a time. RetinaWeave registers se
 4. **Assemble.** Start with the pair with most inliers, then keep adding the photo that best matches the current mosaic. Implausible transforms are rejected and reported.
 5. **Blend.** Combine the photos with low-pass filtered masks, so that no seam is visible.
 
+<p align="center">
+  <img src="images/retinaweave_architecture.png" width="900" alt="Pipeline in nine panels. Top row: four input fundus photos, the enhanced green channel, the differential excitation image, and a 16 by 16 pixel block at one keypoint with its 128-value WLD descriptor. Bottom row: matched points between two photos, a table of inliers per pair, the aligned photos without blending, the blending weight, and the final mosaic. A dashed arrow shows that the steps repeat with the current mosaic and the remaining photos.">
+</p>
+
 SIFT and ASIFT run through the same pipeline as baselines. [`METHOD.md`](METHOD.md) describes every step, all settings and how a mosaic is judged correct.
 
 > [!IMPORTANT]
@@ -69,6 +73,7 @@ These numbers come from a quick check on 4 eyes, where one eye is 25 percentage 
 | [`run_all.py`](run_all.py) | Runs all experiments, and writes the tables and figures |
 | [`download_fundus_data.py`](download_fundus_data.py) | Downloads the public datasets |
 | [`METHOD.md`](METHOD.md) | Method, settings, evaluation and data sources |
+| [`images`](images) | Pipeline figure |
 | [`results`](results) | Sample mosaics, figures and result tables |
 
 ## Getting started
